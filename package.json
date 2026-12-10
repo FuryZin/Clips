@@ -1,16 +1,22 @@
 {
-  "name": "clipzone-backend",
-  "version": "1.1.0",
+  "name": "clipzone-ai-studio",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
+  "engines": { "node": ">=20" },
   "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js"
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check": "node --check src/server.js && node --check src/ai.js && node --check src/media.js && node --check public/app.js"
   },
   "dependencies": {
-    "dotenv": "^17.2.2",
-    "express": "^4.19.2",
-    "express-session": "^1.18.0",
-    "multer": "^2.0.2"
+    "better-sqlite3": "^11.10.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-session": "^1.18.1",
+    "helmet": "^8.1.0",
+    "multer": "^2.0.2",
+    "openai": "^5.12.2"
   }
 }
